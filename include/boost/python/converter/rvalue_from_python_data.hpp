@@ -119,6 +119,7 @@ struct rvalue_from_python_data : rvalue_from_python_storage<T>
 //
 template <class T>
 inline rvalue_from_python_data<T>::rvalue_from_python_data(rvalue_from_python_stage1_data const& _stage1)
+    : rvalue_from_python_storage<T>()
 {
     this->stage1 = _stage1;
 }
